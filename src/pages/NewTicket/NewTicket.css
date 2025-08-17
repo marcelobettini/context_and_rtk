@@ -1,0 +1,22 @@
+.new-ticket-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.new-ticket-form {
+    background-color: var(--bg-secondary);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+    width: 600px;
+}
+
+@media screen and (width < 700px) {
+    .new-ticket-form {
+        width: 86%;
+    }
+
+}

@@ -66,5 +66,4 @@ export const ThemeProvider = ({ children }: Props) => {
             {children}
         </ThemeContext.Provider>
     )
-
 }
