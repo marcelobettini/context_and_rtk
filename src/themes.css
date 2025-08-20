@@ -9,6 +9,7 @@ body.light {
     --text-secondary: #6c757d;
     --text-muted: #9299a1;
     --border-color: #dee2e6;
+    --error-color: rgb(243, 54, 21);
     --accent-color: #007bff;
     --accent-hover: #0056b3;
     --shadow: rgba(0, 0, 0, 0.1);
@@ -27,6 +28,7 @@ body.dark {
     --text-muted: #808080;
     --border-color: #404040;
     --accent-color: #4dabf7;
+    --error-color: tomato;
     --accent-hover: #339af0;
     --shadow: rgba(0, 0, 0, 0.3);
     --card-bg: #2d2d2d;
