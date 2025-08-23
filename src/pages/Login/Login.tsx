@@ -1,7 +1,7 @@
 import { useUser } from '../../context/UserContext'
 import './Login.css'
 function Login() {
-    const { user, setUser, saveUserToLocalStorage } = useUser()
+    const { setUser, saveUserToLocalStorage } = useUser()
     const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
         event.preventDefault()
         const formData = new FormData(event.currentTarget)
@@ -14,7 +14,6 @@ function Login() {
     return (
         <div className="login-container">
             <form className="login-form" onSubmit={handleSubmit}>
-                <p>User:{user}</p>
                 <label htmlFor="username">Username:</label>
                 <input type="text" id="username" name="username" />
                 <label htmlFor="password">Password:</label>
