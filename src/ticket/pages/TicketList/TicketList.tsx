@@ -1,8 +1,11 @@
 // import type { Ticket as TicketType } from '../../types'
-import tickets from '../../data/data.json'
+import { useAppSelector } from '../../../app/hooks'
+import type { Ticket } from '../../../types'
 import TicketRow from '../../components/TicketRow/TicketRow'
 import './TicketList.css'
 function TicketList() {
+    const { tickets } = useAppSelector(({ ticket }) => ticket)
+    console.log(tickets)
     return (
         <div>
             <table className='ticket-table'>
@@ -15,7 +18,7 @@ function TicketList() {
                     </tr>
                 </thead>
                 <tbody>
-                    {tickets.map((ticket) => (
+                    {tickets.map((ticket: Ticket) => (
                         <TicketRow
                             key={ticket.id}
                             ticket={ticket}

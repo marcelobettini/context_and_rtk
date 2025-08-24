@@ -1,4 +1,4 @@
-import { useUser } from "../../context/UserContext"
+import { useUser } from "../../../context/UserContext"
 import { useNavigate } from "react-router"
 function Footer() {
     const { setUser } = useUser()
