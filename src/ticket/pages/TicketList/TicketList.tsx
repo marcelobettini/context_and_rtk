@@ -14,6 +14,7 @@ function TicketList() {
                         <th>Producto</th>
                         <th>Descripción</th>
                         <th>Estado</th>
+                        <th>Borrar</th>
 
                     </tr>
                 </thead>
